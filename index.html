@@ -3,9 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#090b19">
+    <meta name="description" content="A little sparkle, a fresh beginning, and warm wishes for a wonderful 2027.">
+    <title>Happy New Year 2027 ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    this is my html
+    <canvas class="fireworks" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="topbar">
+        <a class="brand" href="#home" aria-label="New Year home"><span class="brand-mark">✳</span> A FRESH BEGINNING</a>
+        <a class="top-link" href="#wish">A note for you <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="home">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> THE FUTURE LOOKS BRIGHT <span class="eyebrow-line"></span></p>
+                <h1 id="hero-title">Here’s to<br><span class="headline-script">what’s next.</span></h1>
+                <p class="intro">New year. New light. A whole world of possibility waiting to unfold.</p>
+                <a class="wish-button" href="#wish">Step into 2027 <span aria-hidden="true">↘</span></a>
+                <div class="hero-foot"><span class="mini-spark">✦</span> MADE FOR A LITTLE MAGIC <span class="foot-rule"></span> 01 / 01 / 2027</div>
+            </div>
+            <div class="year-art" aria-label="2027, a new chapter">
+                <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+                <span class="year-star star-a">✦</span><span class="year-star star-b">✧</span><span class="year-star star-c">✦</span>
+                <p class="year-label">A BRAND NEW CHAPTER</p>
+                <div class="year">2027</div>
+                <div class="year-caption"><span></span> HAPPY NEW YEAR <span></span></div>
+                <div class="year-glow"></div>
+            </div>
+            <a class="scroll-cue" href="#wish"><span></span> SCROLL TO THE GOOD PART</a>
+        </section>
+
+        <section class="wish-section" id="wish">
+            <div class="wish-inner">
+                <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE WISH FOR YOU <span class="eyebrow-line"></span></p>
+                <h2>May your year be<br><em>beautifully unexpected.</em></h2>
+                <p class="wish-copy">May 2027 bring slow mornings, big laughs, brave new beginnings, and the kind of little moments you’ll remember forever. Here’s to finding your people, following your wonder, and making room for joy.</p>
+                <div class="wish-signoff"><span class="signoff-rule"></span><span>With hope &amp; a little sparkle</span><span class="signoff-rule"></span></div>
+                <button class="celebrate-button" id="celebrate" type="button"><span aria-hidden="true">✧</span> Make a little magic <span aria-hidden="true">✧</span></button>
+            </div>
+            <div class="floating-star float-one">✧</div><div class="floating-star float-two">✦</div>
+        </section>
+    </main>
+    <footer><span>HELLO, 2027 <span class="footer-star">✦</span></span><span>Here’s to the moments we haven’t met yet.</span><a href="#home">BACK TO THE TOP ↑</a></footer>
 </body>
 </html>
